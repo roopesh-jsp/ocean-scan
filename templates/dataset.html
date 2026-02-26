@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        .bg-info p,
+        .bg-info li {
+            font-size: 20px;
+        }
+    </style>
+    <title>Dataset</title>
+</head>
+
+<body>
+    {% include 'navbar.html' %}
+
+    <div class="container mt-5 p-4 bg-info rounded">
+        <div class="row d-flex align-items-center p-4">
+            <div class="col-md-12 p-4 shadow bg-light rounded">
+                <h1 class="text-center fw-semibold">Explore Our Extensive Marine Image Dataset!</h1>
+                <hr>
+                <p>
+                    Welcome to our comprehensive dataset of marine images,meticulously curated to support research and
+                    development in sea animal classification. This valuable resource offers a diverse collection of
+                    high-quality images featuring various marine species in their natural habitats.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container  mt-5 p-4 bg-info rounded">
+        <div class="row d-flex align-items-center p-4">
+            <div class="col-md-12 p-4 shadow bg-light rounded">
+                <h1 class="text-center">Key features</h1>
+                <hr>
+                <p> A high-quality and diverse dataset is crucial for the development of accurate and reliable model
+                    training. Here are some key features of our dataset:
+                </p>
+                <ul>
+                    <li>
+                        <strong>Diverse Species:</strong>
+                        Our dataset includes a wide range of marine organisms, from fish and mammals to invertebrates
+                        and plankton.
+                    </li>
+                    <li><strong>High-Quality Images:</strong>
+                        All images are captured in excellent resolution and clarity, providing detailed visual
+                        information.
+                    </li>
+                    <li>
+                        <strong>Accurate Labeling:</strong>
+                        Each image is carefully labeled with the correct species identification, ensuring reliable
+                        training data.
+                    </li>
+                    <li>
+                        <strong>Varied Environments:</strong>
+                        The dataset encompasses a variety of marine environments, including oceans, seas, and coastal
+                        regions.
+                    </li>
+                </ul>
+                <p>
+                    By providing a valuable resource for the research community, our dataset aims to contribute to
+                    the advancement of AI-powered sea creatures classification.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="container  mt-5 p-4 bg-info rounded">
+        <div class="row p-4">
+            <div class="col-md-7 p-4 shadow bg-light rounded">
+                <h1 class="text-center">Explore the dataset</h1>
+                <hr>
+                <ul>
+                    <li><strong>Sample Images:</strong>
+                        Browse through a selection of representative images from our dataset. These samples will
+                        give you a glimpse of the visual diversity and quality of the data.
+                    </li>
+                    <li>
+                        <strong>Downloadable Dataset:</strong> Access the complete dataset for your own research or
+                        development projects. The dataset is provided in a standardized format, making it easy to
+                        integrate into your workflows.
+                    </li>
+                </ul>
+            </div>
+            <div class="col-md-1"></div>
+            <div class="col-md-4 p-4 shadow bg-light rounded d-flex flex-column align-items-center">
+                <h2 class="text-center">Download Here</h2>
+                <hr>
+                <p class="text-center">Sea_Creatures_Classification_Dataset.zip</p>
+                <a href="../static/Dataset.zip" download="Sea_Creatures_Classification_Dataset.zip"
+                    class="btn btn-primary">Download</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="container shadow bg-info p-4 mt-5">
+        <h2 class="text-center">Sample Images</h2>
+        <hr>
+        <div class="row ">
+            <div class="col-md-3">
+                <img src="../static/images/samples/Clams.jpg" alt="" class="img-thumbnail">
+                <p class="ms-4 fs-4">Clams</p>
+            </div>
+            <div class="col-md-3">
+                <img src="../static/images/samples/Corals.jpg" alt="" class="img-thumbnail">
+                <p class="ms-4 fs-4">Corals</p>
+            </div>
+            <div class="col-md-3">
+                <img src="../static/images/samples/Jelly Fish.jpg" alt="" class="img-thumbnail">
+                <p class="ms-4 fs-4">Jelly Fish</p>
+            </div>
+            <div class="col-md-3">
+                <img src="../static/images/samples/Octopus.jpg" alt="" class="img-thumbnail">
+                <p class="ms-4 fs-4">Octopus</p>
+            </div>
+            <div class="col-md-3">
+                <img src="../static/images/samples/Otter.jpg" alt="" class="img-thumbnail">
+                <p class="ms-4 fs-4">Otter</p>
+            </div>
+            <div class="col-md-3">
+                <img src="../static/images/samples/Puffer Fish.jpg" alt="" class="img-thumbnail">
+                <p class="ms-4 fs-4">Puffer Fish</p>
+            </div>
+            <div class="col-md-3">
+                <img src="../static/images/samples/Sea Horse.jpg" alt="" class="img-thumbnail">
+                <p class="ms-4 fs-4">Sea Horse</p>
+            </div>
+            <div class="col-md-3">
+                <img src="../static/images/samples/Sea Urchins.jpg" alt="" class="img-thumbnail">
+                <p class="ms-4 fs-4">Sea Urchins</p>
+            </div>
+            <div class="col-md-3">
+                <img src="../static/images/samples/Shark.jpg" alt="" class="img-thumbnail">
+                <p class="ms-4 fs-4">Shark</p>
+            </div>
+            <div class="col-md-3">
+                <img src="../static/images/samples/Star Fish.jpg" alt="" class="img-thumbnail">
+                <p class="ms-4 fs-4">Star Fish</p>
+            </div>
+            <div class="col-md-3">
+                <img src="../static/images/samples/Turtle_Tortoise.jpg" alt="" class="img-thumbnail">
+                <p class="ms-4 fs-4">Turtle Tortoise</p>
+            </div>
+            <div class="col-md-3">
+                <img src="../static/images/samples/Whale.jpg" alt="" class="img-thumbnail">
+                <p class="ms-4 fs-4">Whale</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html> 
